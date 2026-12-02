@@ -41,7 +41,7 @@ type BlockSizeConstraints struct {
 	Max       uint32
 }
 
-var defaultBlockSizes = BlockSizeConstraints{1, 4096, 0xffffffff}
+var defaultBlockSizes = BlockSizeConstraints{1, 512, 0xffffffff}
 
 type connParameters struct {
 	Export     Export
